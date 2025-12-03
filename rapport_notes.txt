@@ -1,0 +1,24 @@
+=== Rapport des notes ===
+Nombre d'étudiants : 8
+Notes originales : [12, 9, 15, 8, 17, 13, 19, 10]
+Notes après bonus : [13, 10, 16, 9, 18, 14, 20, 11]
+Moyenne initiale : 12.88
+Moyenne après bonus : 13.88
+Notes >= 12 (validées) : 5 étudiants
+Moyenne normalisée (sur 100) : 69.38
+Top 3 des notes (après bonus) : [20, 18, 16]
+
+--- Classification des notes (normalisées sur 100) ---
+Validation (>= 60) : 5 étudiants
+Rattrapage (>= 50) : 2 étudiants
+Échec (< 50) : 1 étudiants
+
+--- Détails par étudiant ---
+Étudiant 01 - Note initiale: 12.00, Après bonus: 13.00, Normalisée (100): 65.00 (Validation)
+Étudiant 02 - Note initiale: 9.00, Après bonus: 10.00, Normalisée (100): 50.00 (Rattrapage)
+Étudiant 03 - Note initiale: 15.00, Après bonus: 16.00, Normalisée (100): 80.00 (Validation)
+Étudiant 04 - Note initiale: 8.00, Après bonus: 9.00, Normalisée (100): 45.00 (Échec)
+Étudiant 05 - Note initiale: 17.00, Après bonus: 18.00, Normalisée (100): 90.00 (Validation)
+Étudiant 06 - Note initiale: 13.00, Après bonus: 14.00, Normalisée (100): 70.00 (Validation)
+Étudiant 07 - Note initiale: 19.00, Après bonus: 20.00, Normalisée (100): 100.00 (Validation)
+Étudiant 08 - Note initiale: 10.00, Après bonus: 11.00, Normalisée (100): 55.00 (Rattrapage)
